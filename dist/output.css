@@ -554,14 +554,17 @@ video {
   display: none;
 }
 
+.order-1 {
+  order: 1;
+}
+
+.order-2 {
+  order: 2;
+}
+
 .mx-auto {
   margin-left: auto;
   margin-right: auto;
-}
-
-.my-\[40px\] {
-  margin-top: 40px;
-  margin-bottom: 40px;
 }
 
 .my-auto {
@@ -569,28 +572,8 @@ video {
   margin-bottom: auto;
 }
 
-.mt-\[100px\] {
-  margin-top: 100px;
-}
-
-.mt-\[10px\] {
-  margin-top: 10px;
-}
-
-.ms-\[100px\] {
-  margin-inline-start: 100px;
-}
-
-.me-\[100px\] {
-  margin-inline-end: 100px;
-}
-
-.ml-\[100px\] {
-  margin-left: 100px;
-}
-
-.mr-\[100px\] {
-  margin-right: 100px;
+.mb-\[20px\] {
+  margin-bottom: 20px;
 }
 
 .flex {
@@ -607,18 +590,6 @@ video {
 
 .max-w-\[1170px\] {
   max-width: 1170px;
-}
-
-.basis-2 {
-  flex-basis: 0.5rem;
-}
-
-.basis-\[50\%_50\%\] {
-  flex-basis: 50% 50%;
-}
-
-.basis-\[50\%\] {
-  flex-basis: 50%;
 }
 
 .basis-\[40\%\] {
@@ -649,85 +620,8 @@ video {
   gap: 30px;
 }
 
-.rounded-\[20px\] {
-  border-radius: 20px;
-}
-
-.rounded-\[20px_40px\] {
-  border-radius: 20px 40px;
-}
-
-.rounded-\[20px_60px\] {
-  border-radius: 20px 60px;
-}
-
-.rounded-\[0px_60px\] {
-  border-radius: 0px 60px;
-}
-
-.rounded-\[40px\] {
-  border-radius: 40px;
-}
-
-.rounded-\[10px_40px\] {
-  border-radius: 10px 40px;
-}
-
-.rounded-\[5px\] {
-  border-radius: 5px;
-}
-
-.rounded-s-\[20px\] {
-  border-start-start-radius: 20px;
-  border-end-start-radius: 20px;
-}
-
-.rounded-e-\[20px\] {
-  border-start-end-radius: 20px;
-  border-end-end-radius: 20px;
-}
-
-.rounded-t-\[40px\] {
-  border-top-left-radius: 40px;
-  border-top-right-radius: 40px;
-}
-
-.rounded-b-\[40px\] {
-  border-bottom-right-radius: 40px;
-  border-bottom-left-radius: 40px;
-}
-
-.rounded-e-\[40px\] {
-  border-start-end-radius: 40px;
-  border-end-end-radius: 40px;
-}
-
-.rounded-l-\[40px\] {
-  border-top-left-radius: 40px;
-  border-bottom-left-radius: 40px;
-}
-
-.rounded-r-\[40px\] {
-  border-top-right-radius: 40px;
-  border-bottom-right-radius: 40px;
-}
-
-.border-2 {
-  border-width: 2px;
-}
-
-.border-solid {
-  border-style: solid;
-}
-
-.border-red-500 {
-  --tw-border-opacity: 1;
-  border-color: rgb(239 68 68 / var(--tw-border-opacity, 1));
-}
-
-.bg-rky {
-  --tw-bg-opacity: 1;
-  background-color: rgb(0 0 255 / var(--tw-bg-opacity, 1));
+.rounded-\[0px_50px\] {
+  border-radius: 0px 50px;
 }
 
 .bg-slate-300 {
@@ -735,35 +629,8 @@ video {
   background-color: rgb(203 213 225 / var(--tw-bg-opacity, 1));
 }
 
-.bg-black {
-  --tw-bg-opacity: 1;
-  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
-}
-
-.bg-orange-400 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(251 146 60 / var(--tw-bg-opacity, 1));
-}
-
-.bg-\[\#2699fb\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(38 153 251 / var(--tw-bg-opacity, 1));
-}
-
 .p-\[20px\] {
   padding: 20px;
-}
-
-.p-\[20px_30px\] {
-  padding: 20px 30px;
-}
-
-.p-\[20px_15px\] {
-  padding: 20px 15px;
-}
-
-.p-\[10px_15px\] {
-  padding: 10px 15px;
 }
 
 .px-\[20px\] {
@@ -779,26 +646,6 @@ video {
 .py-\[20px\] {
   padding-top: 20px;
   padding-bottom: 20px;
-}
-
-.py-\[30px\] {
-  padding-top: 30px;
-  padding-bottom: 30px;
-}
-
-.py-\[20px-15px\] {
-  padding-top: 20px-15px;
-  padding-bottom: 20px-15px;
-}
-
-.py-\[20px_15px\] {
-  padding-top: 20px 15px;
-  padding-bottom: 20px 15px;
-}
-
-.py-\[20px_30px\] {
-  padding-top: 20px 30px;
-  padding-bottom: 20px 30px;
 }
 
 .pb-\[15px\] {
@@ -821,20 +668,16 @@ video {
   padding-top: 10px;
 }
 
+.pt-\[30px\] {
+  padding-top: 30px;
+}
+
 .text-center {
   text-align: center;
 }
 
 .font-serif {
   font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-}
-
-.font-mono {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-}
-
-.font-sans {
-  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
 .text-\[15px\] {
@@ -845,20 +688,24 @@ video {
   font-size: 18px;
 }
 
+.text-\[25px\] {
+  font-size: 25px;
+}
+
 .text-\[30px\] {
   font-size: 30px;
 }
 
+.text-\[40px\] {
+  font-size: 40px;
+}
+
+.text-\[50px\] {
+  font-size: 50px;
+}
+
 .font-bold {
   font-weight: 700;
-}
-
-.uppercase {
-  text-transform: uppercase;
-}
-
-.lowercase {
-  text-transform: lowercase;
 }
 
 .capitalize {
@@ -869,14 +716,9 @@ video {
   line-height: 1.5rem;
 }
 
-.text-red-800 {
+.text-red-700 {
   --tw-text-opacity: 1;
-  color: rgb(153 27 27 / var(--tw-text-opacity, 1));
-}
-
-.text-white {
-  --tw-text-opacity: 1;
-  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+  color: rgb(185 28 28 / var(--tw-text-opacity, 1));
 }
 
 .shadow-lg {
@@ -892,9 +734,12 @@ video {
 }
 
 @media (min-width: 768px) {
-  .md\:mx-\[20px\] {
-    margin-left: 20px;
-    margin-right: 20px;
+  .md\:order-1 {
+    order: 1;
+  }
+
+  .md\:order-2 {
+    order: 2;
   }
 
   .md\:mt-\[80px\] {
